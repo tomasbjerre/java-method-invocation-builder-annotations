@@ -1,3 +1,12 @@
+## 1.5.4 (2026-12-02)
+
+### Dependency updates
+
+- update dependency gradle to v9.9.3 (#12) ([894fa](https://github.com/tomasbjerre/java-method-invocation-builder-annotations/commit/894fa63f2e9e956) renovate[bot])  
+- update dependency gradle to v9.9.2 (#11) ([30250](https://github.com/tomasbjerre/java-method-invocation-builder-annotations/commit/30250ea3039ef84) renovate[bot])  
+- update dependency gradle to v9.9.1 (#10) ([57794](https://github.com/tomasbjerre/java-method-invocation-builder-annotations/commit/577948d0bd65b5d) renovate[bot])  
+- update dependency gradle to v9.9.0 (#9) ([f236e](https://github.com/tomasbjerre/java-method-invocation-builder-annotations/commit/f236eb3d85d2915) renovate[bot])  
+- update plugin se.bjurr.gradle.bundle-jar to v2.4.5 (#8) ([f57b0](https://github.com/tomasbjerre/java-method-invocation-builder-annotations/commit/f57b0f74864690a) renovate[bot])  
 ## 1.5.3 (2026-10-20)
 
 ### Dependency updates
